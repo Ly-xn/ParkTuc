@@ -1,0 +1,19 @@
+{
+  "name": "ParkTuc — Estacionamiento Tucumán",
+  "short_name": "ParkTuc",
+  "description": "Mapa en tiempo real de dónde se puede estacionar en la calle en San Miguel de Tucumán.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "orientation": "portrait-primary",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
